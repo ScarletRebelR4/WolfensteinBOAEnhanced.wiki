@@ -10,10 +10,12 @@
 ### * New mechanics for weapons: Some have more applications beyond their original desigh (i.e., the Flamethrower actually sets enemies on fire and deals damage over time).
 ### * A host of new weapons are available to the player, if you can find them. Iconic American weapons such as the M1918 BAR and the M1 Garand are present, along with powerful German weapons such as the MG42 & StG44. More exotic weapons are available, including a few surprises.
 ### * Improved damage & damage feedback system; enemy painstates are more consistent, enemy hitboxes are improved, and location based damage is fully utilized.
+### * Improved blood & gore system: Enemies gib more often with explosive weapons, and some weapons will cause them to be turned into paste.
 ### * Reimagined dynamic music system: Higher quality samples for the musical scores are used throughout the game, along with adding or replacing new and existing tracks with music that is more appropriate for each mission segment.
 ### * Improved enemies and bosses: Enemies & bosses will deal similar damage to the player depending on the weapon they're carrying.
 ### * New boss fights: Hans Grosse is out for Blazkowicz's blood!
 ### * Improved sound design: All sound effects for the world and enemies have better variety.
+### * Improved shop: The Quartermaster carries items that feel more appropriate for the supernatural elements of Wolfenstein. Our tribute to Captain America is somewhere in there.
 ### * Restored censored content: (Almost) Everything that was censored has been brought back.
 
 ## Thanks for reading. Credit goes to Realm667 for making a great baseline and an epic mod. Agent Scarlet, signing off.
