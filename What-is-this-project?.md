@@ -18,4 +18,4 @@
 ### * Improved shop: The Quartermaster carries items that feel more appropriate for the supernatural elements of Wolfenstein. Our tribute to Captain America is somewhere in there.
 ### * Restored censored content: (Almost) Everything that was censored has been brought back.
 
-## Thanks for reading. Credit goes to Realm667 for making a great baseline and an epic mod. Agent Scarlet, signing off.
+## Thanks for reading. Credit goes to Realm667 for making a great baseline for an ambitious & epic game. Agent Scarlet, signing off.
